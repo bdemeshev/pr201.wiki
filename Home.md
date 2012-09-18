@@ -6,12 +6,12 @@
 
 Мелочи (часто недоделанные):
 * Геометрия случайных величин
-* Байесовские сети
+* [Байесовские сети](raw/master/bayesian_networks/2011_bayes_networks.pdf)
 * Неравенство Берри-Эссеена
-* Многомерное нормальное распределение
+* [Многомерное нормальное распределение](raw/master/gaussian/gaussian_main.pdf)
 * [Метод моментов](raw/master/meth_moments/meth_moments_main.pdf)
-* Тест для школьников
+* [Тест для школьников](raw/master/intro_test/intro_test.pdf)
 * Задача про ключи и копилки
-* Преподавание теории вероятностей
+* [Преподавание](raw/master/teaching_probability/2011_teaching_probability.pdf) теории вероятностей
 * Метод максимального правдоподобия
 
