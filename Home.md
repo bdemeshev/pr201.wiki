@@ -25,7 +25,7 @@
 * Разобрали 1,2 и 3 с листка 2
 Домашнее задание:
 * Дорешать задачи с листка 2
-* Установить [texlive]() (выбирать full installation), [texmaker](http://www.xm1math.net/texmaker/download.html)
+* Установить [texlive](http://www.tug.org/texlive/acquire-netinstall.html) (выбирать full installation), [texmaker](http://www.xm1math.net/texmaker/download.html)
 * Написать в техе 5 интересных фактов о себе с фотографией
 
 Подсказка: Cкачайте 5 фактов [про Хрюшу](raw/master/latex_examples/5_facts/5_facts.tex) и его [фотографию](raw/master/latex_examples/5_facts/khrusha.jpg). Запустите texmaker. Откройте файл `5_facts.tex`. Скомпилируйте скачанный `tex` файл в готовый `pdf` файл (нажмите стрелочку напротив `Quick build` или F1). В результате получится готовый pdf файл для Хрюши. 
