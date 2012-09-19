@@ -4,6 +4,7 @@
 * Старые [листки по статистике](raw/master/tvims_sem14_end_old/ps14_end.pdf)
 * [Коллекция контрольных работ](raw/master/prob_exams_collection/2011_prob_exam_collection.pdf) начиная с 2005 года!
 * [Задачник](raw/master/probab_pset/new_el.pdf) по теории вероятностей и математической статистике
+* Список [компьютерных программа](https://github.com/bdemeshev/em301/wiki/Software), часть из которых мы будем использовать
 
 Мелочи (часто недоделанные):
 ---------------------------
