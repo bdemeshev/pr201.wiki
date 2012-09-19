@@ -24,7 +24,8 @@
 Домашнее задание:
 * Установить texlive (выбирать full installation), texmaker
 * Написать в техе 5 интересных фактов о себе с фотографией
-Подсказка: Cкачайте 5 фактов [про Хрюшу](raw/master/latex_examples/5_facts/5_facts.tex) и его [фотографию](raw/master/latex_examples/5_facts/khrusha.jpg). Запустите texmaker. Откройте файл `5_facts.tex`. Скомпилируйте готовый pdf файл (нажмите стрелочку напротив `Quick build` или F1). В результате получится готовый pdf файл для Хрюши. 
+
+Подсказка: Cкачайте 5 фактов [про Хрюшу](raw/master/latex_examples/5_facts/5_facts.tex) и его [фотографию](raw/master/latex_examples/5_facts/khrusha.jpg). Запустите texmaker. Откройте файл `5_facts.tex`. Скомпилируйте скачанный `tex` файл в готовый `pdf` файл (нажмите стрелочку напротив `Quick build` или F1). В результате получится готовый pdf файл для Хрюши. 
 * Дорешать задачи с листка 2
 
 
