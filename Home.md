@@ -8,6 +8,7 @@
 * [Коллекция контрольных работ](raw/master/prob_exams_collection/2011_prob_exam_collection.pdf) начиная с 2005 года!
 * [Задачник](raw/master/probab_pset/new_el.pdf) по теории вероятностей и математической статистике
 * Список [компьютерных программ](https://github.com/bdemeshev/em301/wiki/Software), часть из которых мы будем использовать
+* Примеры [на латехе](https://github.com/bdemeshev/pr201/wiki/latex_examples)
 
 Мелочи (часто недоделанные):
 ---------------------------
@@ -31,7 +32,8 @@
 * Установить [texlive](http://www.tug.org/texlive/acquire-netinstall.html) (выбирать full installation), [texmaker](http://www.xm1math.net/texmaker/download.html)
 * Написать в техе 5 интересных фактов о себе с фотографией
 
-Подсказка: Cкачайте 5 фактов [про Хрюшу](raw/master/latex_examples/5_facts/5_facts.tex) и его [фотографию](raw/master/latex_examples/5_facts/khrusha.jpg). Запустите texmaker. Откройте файл `5_facts.tex`. Скомпилируйте скачанный `tex` файл в готовый `pdf` файл (нажмите стрелочку напротив `Quick build` или F1). В результате получится готовый pdf файл для Хрюши. 
+Для подсказки примеры [на латехе](https://github.com/bdemeshev/pr201/wiki/latex_examples)
+
 
 
 ### Семинар 1. 12.09.12
