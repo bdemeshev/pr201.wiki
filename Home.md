@@ -25,8 +25,8 @@
 Логи семинаров
 --------------
 ### Семинар 2. 19.09.12
-На семинаре:
 * Разобрали 1,2 и 3 с листка 2
+
 Домашнее задание:
 * Дорешать задачи с листка 2
 * Установить [texlive](http://www.tug.org/texlive/acquire-netinstall.html) (выбирать full installation), [texmaker](http://www.xm1math.net/texmaker/download.html)
@@ -37,8 +37,8 @@
 
 
 ### Семинар 1. 12.09.12
-На семинаре:
 * Разобрали 1, 2, 3, начали 4.
+
 Домашнее задание:
 * [Установить R](http://cran.r-project.org/), [R-studio](http://rstudio.org/)
 * Дорешать задачи с листка 1
