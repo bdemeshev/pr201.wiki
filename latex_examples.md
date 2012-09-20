@@ -3,7 +3,7 @@
 
 * 5 интересных фактов о Хрюше
 
-Скачайте в отдельную папку файлы [`5_facts.tex`](raw/master/latex_examples/5_facts/5_facts.tex) и [`khrusha.jpg`](raw/master/latex_examples/5_facts/khrusha.jpg). Откройте в `texmaker` файл `5_facts.tex`. Скомпилируйте `tex` файл в готовый `pdf` нажав стрелочку у `Quick build`. 
+Скачайте в отдельную папку файлы [`5_facts.tex`](/bdemeshev/pr201/raw/master/latex_examples/5_facts/5_facts.tex) и [`khrusha.jpg`](/bdemeshev/pr201/raw/master/latex_examples/5_facts/khrusha.jpg). Откройте в `texmaker` файл `5_facts.tex`. Скомпилируйте `tex` файл в готовый `pdf` нажав стрелочку у `Quick build`. 
 * CV
 * Контрольная работа 1 по эконометрике
 
