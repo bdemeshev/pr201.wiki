@@ -1,12 +1,14 @@
 Примеры на латех
 ----------------
 
-### 5 интересных фактов о Хрюше
+* 5 интересных фактов о Хрюше
+
 Скачайте в отдельную папку файлы [`5_facts.tex`](/bdemeshev/pr201/raw/master/latex_examples/5_facts/5_facts.tex) и [`khrusha.jpg`](/bdemeshev/pr201/raw/master/latex_examples/5_facts/khrusha.jpg). Откройте в `texmaker` файл `5_facts.tex`. Скомпилируйте `tex`-файл в готовый `pdf` нажав стрелочку у `Quick build`. 
 
-### CV
+* CV
 
-### Контрольная работа 1 по эконометрике
+* Контрольная работа 1 по эконометрике
+
 Скачайте в отдельную папку файлы [`em301_kr01.tex`](/bdemeshev/em301/raw/master/kr_01/em301_kr01.tex) и [`proletarii.jpg`](/bdemeshev/em301/raw/master/kr_01/proletarii.jpg). Откройте в `texmaker` файл `em301_kr01.tex`. Скомпилируйте `tex`-файл в готовый `pdf` нажав стрелочку у `Quick build`. 
 
 Книжки о латехе
