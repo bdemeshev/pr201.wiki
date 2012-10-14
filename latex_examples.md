@@ -15,6 +15,6 @@
 ---------------
 * Воронцов, [Latex в примерах](http://www.ccas.ru/voron/download/voron05latex.pdf)
 * Ширяева, [Введение в тех-программирование](http://www.mmcs.sfedu.ru/docmanupload/doc_download/328---q--tex-q-----)
-* Львовский, [Набор и вёрстка в системе Latex](www.mccme.ru/free-books/llang/newllang.pdf)
+* Львовский, [Набор и вёрстка в системе Latex](http://www.mccme.ru/free-books/llang/newllang.pdf)
 
 Замечание ко всем книжкам! Следует использовать кодировку utf-8 для файлов. Если в книге есть строчка `\usepackage[cp1251]{inputenc}`, то её нужно заменить на `\usepackage[utf8]{inputenc}`.
