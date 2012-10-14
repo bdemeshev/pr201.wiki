@@ -11,8 +11,10 @@
 
 Скачайте в отдельную папку файлы [`em301_kr01.tex`](/bdemeshev/em301/raw/master/kr_01/em301_kr01.tex) и [`proletarii.jpg`](/bdemeshev/em301/raw/master/kr_01/proletarii.jpg). Откройте в `texmaker` файл `em301_kr01.tex`. Скомпилируйте `tex`-файл в готовый `pdf` нажав стрелочку у `Quick build`. 
 
-Книжки о латехе
+Книжки о латехе на русском
 ---------------
 * Воронцов, [Latex в примерах](http://www.ccas.ru/voron/download/voron05latex.pdf)
+* Ширяева, [Введение в тех-программирование](http://www.mmcs.sfedu.ru/docmanupload/doc_download/328---q--tex-q-----)
+* Львовский, [Набор и вёрстка в системе Latex](www.mccme.ru/free-books/llang/newllang.pdf)
 
-Есть одна существенная промашка в начале книжки Воронцова! Следует использовать кодировку utf-8 для файлов. Поэтому строчку `\usepackage[cp1251]{inputenc}` нужно заменить на `\usepackage[utf8]{inputenc}`.
+Замечание ко всем книжкам! Следует использовать кодировку utf-8 для файлов. Если в книге есть строчка `\usepackage[cp1251]{inputenc}`, то её нужно заменить на `\usepackage[utf8]{inputenc}`.
