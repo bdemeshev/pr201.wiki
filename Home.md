@@ -59,3 +59,8 @@
 Домашнее задание:
 * [Установить R](http://cran.r-project.org/), [R-studio](http://rstudio.org/)
 * Дорешать задачи с листка 1
+
+
+
+## Лицензия
+Созданные мной для данного курса материалы распространяются по лицензии [Creative Commons Attribution-NonCommercial-ShareAlike](http://creativecommons.org/licenses/by-nc-sa/3.0/deed.ru)
