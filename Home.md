@@ -60,9 +60,9 @@
 * [Установить R](http://cran.r-project.org/), [R-studio](http://rstudio.org/)
 * Дорешать задачи с листка 1
 
-Интересные статьи
+### Интересные статьи
 * Li, Martingale Approach to the Study of [Occurrence of Sequence Patterns](http://projecteuclid.org/DPubS?service=UI&version=1.0&verb=Display&handle=euclid.aop/1176994578)
-
+* 
 
 
 ## Лицензия
