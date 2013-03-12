@@ -30,6 +30,7 @@
 * Построение доверительных интервалов по реальным данным
 * Построение доверительных интервалов с помощью ML
 * [Скрипт с комментариями](https://github.com/bdemeshev/pr201/raw/master/training_koko/training_koko.R)
+* [Продолжение скрипта](https://github.com/bdemeshev/pr201/raw/master/training_koko/training_koko_2.R)
 * [Упражнения с семинара](https://github.com/bdemeshev/pr201/raw/master/training_koko/training_koko.pdf)
 
 
