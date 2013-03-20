@@ -29,7 +29,7 @@
 * [Домашнее задание](https://github.com/bdemeshev/pr201/raw/master/final_dz/final_dz.pdf)
 
 ### Семинар, 13.03.2013
-* КоКо
+* [КоКо](https://github.com/bdemeshev/pr201/raw/master/koko/koko.pdf)
 
 ### Семинар, 06.03.2013
 * Расчёт E(), Var() и P() с помощью симуляций
