@@ -1,9 +1,9 @@
 '
 Установка
 ---------
-* texlive - кроссплатформенный дистрибутив. Вместо него можно поставить mactex на маке и miktex для windows.
-* texmaker - кроссплатформенный текстовый редактор, ориентированный на latex
-* lyx - редактор документов с latex'ом за кадром
+* [texlive](http://www.tug.org/texlive/acquire-netinstall.html) - кроссплатформенный дистрибутив. Вместо него можно поставить [mactex](http://tug.org/mactex/) на маке и miktex для windows.
+* [texmaker](http://www.xm1math.net/texmaker/) - кроссплатформенный текстовый редактор, ориентированный на latex
+* [lyx](http://www.lyx.org/Home) - редактор документов с latex'ом за кадром, альтернатива `texmaker`.
 
 
 Примеры на латех
