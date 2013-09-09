@@ -3,12 +3,13 @@
 
 Материалы:
 ----------
-* [Листки к семинарам](raw/master/tvims_sem_notes/2011_tv_sem.pdf), не доделана статистика...
+* Листки [к семинарам 2013-2014 для i-потока](), [текущие оценки](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedE0yd1MxT3Y4YW5RZlplTEc2ZVJEeEE&output=html)
 * [Видео-записи](https://vimeo.com/album/2521777) семинаров
-* Старые [листки по статистике](raw/master/tvims_sem14_end_old/ps14_end.pdf)
 * [Коллекция контрольных работ](raw/master/prob_exams_collection/2011_prob_exam_collection.pdf) начиная с 2005 года!
 * [Задачник](raw/master/probab_pset/new_el.pdf) по теории вероятностей и математической статистике
-* Список [компьютерных программ](https://github.com/bdemeshev/em301/wiki/Software), часть из которых мы будем использовать
+* Инструкция по установке [набора R, R-studio, Latex, Texmaker]()
+* Список полезных [компьютерных программ](https://github.com/bdemeshev/em301/wiki/Software)
+* [ПRo R](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedE0yd1MxT3Y4YW5RZlplTEc2ZVJEeEE&output=html)
 * Примеры [на латехе](https://github.com/bdemeshev/pr201/wiki/latex_examples)
 
 Мелочи (часто недоделанные):
@@ -22,6 +23,8 @@
 * Задача про ключи и копилки
 * [Преподавание](raw/master/teaching_probability/2011_teaching_probability.pdf) теории вероятностей
 * Метод максимального правдоподобия
+* Старые [листки по вероятностям](raw/master/tvims_sem_notes/2011_tv_sem.pdf)
+* Старые [листки по статистике](raw/master/tvims_sem14_end_old/ps14_end.pdf)
 
 
 ### Интересные статьи
