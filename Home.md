@@ -3,11 +3,11 @@
 
 Материалы:
 ----------
-* Листки [к семинарам 2013-2014]() для i-потока, [текущие оценки](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedE0yd1MxT3Y4YW5RZlplTEc2ZVJEeEE&output=html)
+* [Листки к семинарам](), [оценки 2013-2014](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedE0yd1MxT3Y4YW5RZlplTEc2ZVJEeEE&output=html)
 * [Видео-записи](https://vimeo.com/album/2521777) семинаров
 * [Коллекция контрольных работ](raw/master/prob_exams_collection/2011_prob_exam_collection.pdf) начиная с 2005 года!
 * [Задачник](raw/master/probab_pset/new_el.pdf) по теории вероятностей и математической статистике
-* Инструкция по установке [набора R, R-studio, Latex, Texmaker]()
+* ПОДРОБНАЯ [**инструкция по установке**](https://github.com/bdemeshev/em301/wiki/install_bundle) софта.
 * Список полезных [компьютерных программ](https://github.com/bdemeshev/em301/wiki/Software)
 * [ПRo R](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedE0yd1MxT3Y4YW5RZlplTEc2ZVJEeEE&output=html)
 * Примеры [на латехе](https://github.com/bdemeshev/pr201/wiki/latex_examples)
@@ -26,12 +26,19 @@
 * Старые [листки по вероятностям](raw/master/tvims_sem_notes/2011_tv_sem.pdf)
 * Старые [листки по статистике](raw/master/tvims_sem14_end_old/ps14_end.pdf)
 
-
 ### Интересные статьи
 * Li, Martingale Approach to the Study of [Occurrence of Sequence Patterns](http://projecteuclid.org/DPubS?service=UI&version=1.0&verb=Display&handle=euclid.aop/1176994578)
 *  Richard Ruggles and Henry Brodie, An Empirical Approach to [Economic Intelligence in World War II](https://engineering.purdue.edu/~ipollak/ece302/FALL09/notes/An_Empirical_Approach_to_Economic_Intelligence_in_World_War_II_Ruggles_Brodie_1947.pdf)
 * Jacob Cohen, [The Earth is Round](http://ist-socrates.berkeley.edu/~maccoun/PP279_Cohen1.pdf)
 * Александр Панчин, [Гомеопатия и научный метод](http://scinquisitor.livejournal.com/35185.html)
+
+## Логи семинаров
+
+### 09.09.2013, Вперёд в рукопашную!
+* Конвенция об обозначениях
+* Интуитивно про P, E
+* Задачи про конфеты, ООР/РОО, амёбу с листка 1.
+* Установить софт, дорешать оставшиеся задачи
 
 ## Лицензия
 Созданные мной для данного курса материалы распространяются по лицензии [Creative Commons Attribution-NonCommercial-ShareAlike](http://creativecommons.org/licenses/by-nc-sa/3.0/deed.ru)
