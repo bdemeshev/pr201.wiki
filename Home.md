@@ -4,6 +4,7 @@
 Материалы:
 ----------
 * [Листки к семинарам](raw/master/tvims_sem_notes/2011_tv_sem.pdf), не доделана статистика...
+* [Видео-записи](https://vimeo.com/album/2521777) семинаров
 * Старые [листки по статистике](raw/master/tvims_sem14_end_old/ps14_end.pdf)
 * [Коллекция контрольных работ](raw/master/prob_exams_collection/2011_prob_exam_collection.pdf) начиная с 2005 года!
 * [Задачник](raw/master/probab_pset/new_el.pdf) по теории вероятностей и математической статистике
