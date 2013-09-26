@@ -11,6 +11,7 @@
 * Список полезных [компьютерных программ](https://github.com/bdemeshev/em301/wiki/Software)
 * [ПRo R](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedE0yd1MxT3Y4YW5RZlplTEc2ZVJEeEE&output=html)
 * Примеры [на латехе](https://github.com/bdemeshev/pr201/wiki/latex_examples)
+* [Учите вероятности и мат. стат](http://www.ted.com/talks/view/lang/en//id/587)!
 
 Мелочи (часто недоделанные):
 ---------------------------
