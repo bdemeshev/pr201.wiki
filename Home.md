@@ -40,7 +40,7 @@
 * Решение задачи про карты аналитически и с помощью симуляций на компе
 * Домашнее задание, сдаётся в распечатанном варианте 14.10.2013 на семинаре
   * 5 фактов о себе с фотографией
-  * решение одной симуляционной [задачи по выбору]()
+  * решение одной симуляционной [задачи по выбору](https://github.com/bdemeshev/pr201/raw/master/tvims_notes_2013/tvims_notes_2013.pdf) из раздела 5
   * еще раз ссылка на [инструкцию по установке](https://github.com/bdemeshev/em301/wiki/install_bundle)
   * Образец от Винни-Пуха. Сохраняете [.Rnw](https://github.com/bdemeshev/pr201/raw/master/2013/wp_demo/wp_demo.Rnw) и [.jpg](https://github.com/bdemeshev/pr201/raw/master/2013/wp_demo/wp.jpg) в одну папку. Открываете .Rnw в R-studio. Нажимаете `Compile pdf`. Если всё установлено верно, то должен получится примерно такой [pdf-файл](https://github.com/bdemeshev/pr201/raw/master/2013/wp_demo/wp_demo.pdf).
 
