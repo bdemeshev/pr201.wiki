@@ -34,6 +34,13 @@
 * Александр Панчин, [Гомеопатия и научный метод](http://scinquisitor.livejournal.com/35185.html)
 * Leemis, McQueston [Univariate distribution relathionships](http://www.math.wm.edu/~leemis/2008amstat.pdf)
 
+### Ссылки на неплохие открытые учебники
+* Наталья Чернова, [Математическая статистика](http://www.nsu.ru/mmf/tvims/chernova/ms/ms_nsu07.pdf)
+* Наталья Чернова, [Теория вероятностей](http://www.nsu.ru/mmf/tvims/chernova/tv/)
+* Robert Ash, [Lectures on statistics](http://www.math.uiuc.edu/~r-ash/Stat.html)
+
+
+
 ## Логи семинаров
 
 ### Семинар 15, 27.01.2014
