@@ -5,8 +5,8 @@
 ----------
 * [Листки к семинарам](https://github.com/bdemeshev/pr201/raw/master/tvims_notes_2013/tvims_notes_2013.pdf) 2013-2014, [оценки](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedE0yd1MxT3Y4YW5RZlplTEc2ZVJEeEE&output=html)
 * [Видео-записи](https://vimeo.com/album/2521777) семинаров
-* [Коллекция контрольных работ](raw/master/prob_exams_collection/2011_prob_exam_collection.pdf) начиная с 2005 года!
-* [Задачник](raw/master/probab_pset/new_el.pdf) по теории вероятностей и математической статистике
+* [Коллекция контрольных работ](https://github.com/bdemeshev/pr201/raw/master/prob_exams_collection/2011_prob_exam_collection.pdf) начиная с 2005 года!
+* [Задачник](https://github.com/bdemeshev/pr201/raw/master/probab_pset/new_el.pdf) по теории вероятностей и математической статистике
 * ПОДРОБНАЯ [**инструкция по установке**](https://github.com/bdemeshev/em301/wiki/install_bundle) софта.
 * Список полезных [компьютерных программ](https://github.com/bdemeshev/em301/wiki/Software)
 * [ПRo R](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedE0yd1MxT3Y4YW5RZlplTEc2ZVJEeEE&output=html)
