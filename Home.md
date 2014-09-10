@@ -7,7 +7,7 @@
 * Прошлое: [логи 2012](https://github.com/bdemeshev/pr201/wiki/log_12_13), [логи 2013](https://github.com/bdemeshev/pr201/wiki/log_13_14), [видео 2013](https://vimeo.com/album/2521777)
 * [Коллекция контрольных работ](https://github.com/bdemeshev/pr201/raw/master/prob_exams_collection/2011_prob_exam_collection.pdf) начиная с 2005 года!
 * [Задачник](https://github.com/bdemeshev/pr201/raw/master/probab_pset/new_el.pdf) по теории вероятностей и математической статистике
-* Мы используем всю [мощь R]()
+* Мы используем всю [мощь R](https://github.com/bdemeshev/em301/wiki/R)
 * Список других полезных [компьютерных программ](https://github.com/bdemeshev/em301/wiki/Software)
 * Примеры [на латехе](https://github.com/bdemeshev/pr201/wiki/latex_examples)
 * [Учите вероятности и мат. стат](http://www.ted.com/talks/view/lang/en//id/587)!
