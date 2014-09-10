@@ -4,7 +4,7 @@
 Материалы:
 ----------
 * [Листки к семинарам](https://github.com/bdemeshev/pr201/raw/master/tvims_notes_2013/tvims_notes_2013.pdf), [оценки]()
-* Прошлое: [логи 2012](), [логи 2013](), [видео 2013](https://vimeo.com/album/2521777)
+* Прошлое: [логи 2012](https://github.com/bdemeshev/pr201/wiki/log_12_13), [логи 2013](https://github.com/bdemeshev/pr201/wiki/log_13_14), [видео 2013](https://vimeo.com/album/2521777)
 * [Коллекция контрольных работ](https://github.com/bdemeshev/pr201/raw/master/prob_exams_collection/2011_prob_exam_collection.pdf) начиная с 2005 года!
 * [Задачник](https://github.com/bdemeshev/pr201/raw/master/probab_pset/new_el.pdf) по теории вероятностей и математической статистике
 * Мы используем всю [мощь R]()
