@@ -3,7 +3,7 @@
 
 Материалы:
 ----------
-* [Листки к семинарам](https://github.com/bdemeshev/pr201/raw/master/tvims_notes_2013/tvims_notes_2013.pdf), [оценки](https://docs.google.com/spreadsheets/d/1M2Zk-47sOjmkKKMwPouKXMv8eQ-riWbe88LUPyABHKU/pubhtml?gid=1436716905&single=true)
+* [Листки к семинарам](https://github.com/bdemeshev/pr201/raw/master/tvims_notes_2013/tvims_notes_2013.pdf), текущие [оценки](https://docs.google.com/spreadsheets/d/1M2Zk-47sOjmkKKMwPouKXMv8eQ-riWbe88LUPyABHKU/pubhtml?gid=1436716905&single=true), по возможности [видео](http://www.youtube.com/playlist?list=PL1poMUvVlAqfg52mJ8jkqXWU8K71k_66y)
 * Прошлое: [логи 2012](https://github.com/bdemeshev/pr201/wiki/log_12_13), [логи 2013](https://github.com/bdemeshev/pr201/wiki/log_13_14), [видео 2013](https://vimeo.com/album/2521777)
 * [Коллекция контрольных работ](https://github.com/bdemeshev/pr201/raw/master/prob_exams_collection/2011_prob_exam_collection.pdf) начиная с 2005 года!
 * [Задачник](https://github.com/bdemeshev/pr201/raw/master/probab_pset/new_el.pdf) по теории вероятностей и математической статистике
