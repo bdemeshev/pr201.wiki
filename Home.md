@@ -15,16 +15,16 @@
 Мелочи (часто недоделанные):
 ---------------------------
 * Геометрия случайных величин
-* [Байесовские сети](raw/master/bayesian_networks/2011_bayes_networks.pdf)
+* [Байесовские сети](https://github.com/bdemeshev/pr201/raw/master/bayesian_networks/2011_bayes_networks.pdf)
 * Неравенство Берри-Эссеена
-* [Многомерное нормальное распределение](raw/master/gaussian/gaussian_main.pdf)
-* [Метод моментов](raw/master/meth_moments/meth_moments_main.pdf)
-* [Тест для школьников](raw/master/intro_test/intro_test.pdf)
+* [Многомерное нормальное распределение](https://github.com/bdemeshev/pr201/raw/master/gaussian/gaussian_main.pdf)
+* [Метод моментов](https://github.com/bdemeshev/pr201/raw/master/meth_moments/meth_moments_main.pdf)
+* [Тест для школьников](https://github.com/bdemeshev/pr201/raw/master/intro_test/intro_test.pdf)
 * Задача про ключи и копилки
-* [Преподавание](raw/master/teaching_probability/2011_teaching_probability.pdf) теории вероятностей
+* [Преподавание](https://github.com/bdemeshev/pr201/raw/master/teaching_probability/2011_teaching_probability.pdf) теории вероятностей
 * Метод максимального правдоподобия
-* Старые [листки по вероятностям](raw/master/tvims_sem_notes/2011_tv_sem.pdf)
-* Старые [листки по статистике](raw/master/tvims_sem14_end_old/ps14_end.pdf)
+* Старые [листки по вероятностям](https://github.com/bdemeshev/pr201/raw/master/tvims_sem_notes/2011_tv_sem.pdf)
+* Старые [листки по статистике](https://github.com/bdemeshev/pr201/raw/master/tvims_sem14_end_old/ps14_end.pdf)
 
 ### Интересные статьи
 * Li, Martingale Approach to the Study of [Occurrence of Sequence Patterns](http://projecteuclid.org/DPubS?service=UI&version=1.0&verb=Display&handle=euclid.aop/1176994578)
