@@ -25,6 +25,7 @@
 * Jacob Cohen, [The Earth is Round](http://ist-socrates.berkeley.edu/~maccoun/PP279_Cohen1.pdf)
 * Александр Панчин, [Гомеопатия и научный метод](http://scinquisitor.livejournal.com/35185.html)
 * Leemis, McQueston [Univariate distribution relathionships](http://www.math.wm.edu/~leemis/2008amstat.pdf)
+* Ross, [Inspection Paradox](http://ben-israel.rutgers.edu/711/Ross-Inspection.pdf)
 
 
 ### Мелочёвка:
