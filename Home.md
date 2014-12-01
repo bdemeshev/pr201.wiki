@@ -10,7 +10,9 @@
 * Мы используем всю [мощь R](https://github.com/bdemeshev/em301/wiki/R)
 * Список других полезных [компьютерных программ](https://github.com/bdemeshev/em301/wiki/Software)
 * Примеры [на латехе](https://github.com/bdemeshev/pr201/wiki/latex_examples)
-* [Учите вероятности и мат. стат](http://www.ted.com/talks/view/lang/en//id/587)!
+* Агитка с TED: [Учите вероятности и мат. стат](http://www.ted.com/talks/view/lang/en//id/587)!
+* [Статистические таблицы](https://github.com/bdemeshev/pr201/raw/master/stat_tables/e2_pro_tables.pdf)
+* [Теория вероятностей: культурный код](https://github.com/bdemeshev/probability_dna/raw/master/probability_dna.pdf)
 
 ### Хорошие открытые учебники
 * Наталья Чернова, [Математическая статистика](http://www.nsu.ru/mmf/tvims/chernova/ms/ms_nsu07.pdf)
