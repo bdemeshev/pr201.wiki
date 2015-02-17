@@ -28,8 +28,8 @@
 * Александр Панчин, [Гомеопатия и научный метод](http://scinquisitor.livejournal.com/35185.html)
 * Leemis, McQueston [Univariate distribution relathionships](http://www.math.wm.edu/~leemis/2008amstat.pdf)
 * Ross, [Inspection Paradox](http://ben-israel.rutgers.edu/711/Ross-Inspection.pdf)
-* Bradley Efron, Carl Moris, [Stein's paradox in statistics](statweb.stanford.edu/~ckirby/brad/other/Article1977.pdf)
-* Richard Samworth, [Stein's paradox](www.statslab.cam.ac.uk/~rjs57/SteinParadox.pdf)
+* Bradley Efron, Carl Moris, [Stein's paradox in statistics](http://statweb.stanford.edu/~ckirby/brad/other/Article1977.pdf)
+* Richard Samworth, [Stein's paradox](http://www.statslab.cam.ac.uk/~rjs57/SteinParadox.pdf)
 
 ### Мелочёвка:
 * Геометрия случайных величин
